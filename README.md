@@ -20,6 +20,7 @@
 - TX 眼图 / Signal Quality 量测地图：[Gen3–Gen6 TX Signal Quality](./tx-eye-signal-quality-map.md)
 - TX Jitter 量测地图：[Gen3–Gen6 TX Jitter](./tx-jitter-measurement-map.md)
 - TX Preset / EQ 量测地图：[Gen3–Gen6 TX Preset / EQ](./tx-preset-eq-measurement-map.md)
+- TX Test Channel / Reference Channel 地图：[Gen3–Gen6 TX 测试通道](./tx-test-channel-reference-channel-map.md)
 
 ## 路线图
 
