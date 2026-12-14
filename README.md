@@ -22,6 +22,7 @@
 - TX Preset / EQ 量测地图：[Gen3–Gen6 TX Preset / EQ](./tx-preset-eq-measurement-map.md)
 - TX Test Channel / Reference Channel 地图：[Gen3–Gen6 TX 测试通道](./tx-test-channel-reference-channel-map.md)
 - [Gen5 Target Channel / Package — TC-08](./gen5-target-channel-package-tc08.md)
+- [LTSSM 入门状态职责地图](./ltssm-intro-state-map.md)
 
 ## 路线图
 
