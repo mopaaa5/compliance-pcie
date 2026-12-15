@@ -23,6 +23,7 @@
 - TX Test Channel / Reference Channel 地图：[Gen3–Gen6 TX 测试通道](./tx-test-channel-reference-channel-map.md)
 - [Gen5 Target Channel / Package — TC-08](./gen5-target-channel-package-tc08.md)
 - [LTSSM 入门状态职责地图](./ltssm-intro-state-map.md)
+- [Gen5 CEM Add-in Card：Detect → Polling → Configuration → L0 训练路径证据表](./ltssm-detect-polling-configuration-gen5-aic.md)
 
 ## 路线图
 
